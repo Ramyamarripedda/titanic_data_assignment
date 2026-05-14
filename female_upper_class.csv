@@ -1,0 +1,171 @@
+PassengerId,Survived,Pclass,Name,Sex,Age,Fare,Embarked,fare_group
+259,1,1,"Ward, Miss. Anna",female,35.0,512.3292,C,high
+89,1,1,"Fortune, Miss. Mabel Helen",female,23.0,263.0,S,high
+342,1,1,"Fortune, Miss. Alice Elizabeth",female,24.0,263.0,S,high
+312,1,1,"Ryerson, Miss. Emily Borie",female,18.0,262.375,C,high
+743,1,1,"Ryerson, Miss. Susan Parker ""Suzette""",female,21.0,262.375,C,high
+300,1,1,"Baxter, Mrs. James (Helene DeLaudeniere Chaput)",female,50.0,247.5208,C,high
+717,1,1,"Endres, Miss. Caroline Louise",female,38.0,227.525,C,high
+381,1,1,"Bidois, Miss. Rosalie",female,42.0,227.525,C,high
+701,1,1,"Astor, Mrs. John Jacob (Madeleine Talmadge Force)",female,18.0,227.525,C,high
+690,1,1,"Madill, Miss. Georgette Alexandra",female,15.0,211.3375,S,high
+731,1,1,"Allen, Miss. Elisabeth Walton",female,29.0,211.3375,S,high
+780,1,1,"Robert, Mrs. Edward Scott (Elisabeth Walton McMillan)",female,43.0,211.3375,S,high
+857,1,1,"Wick, Mrs. George Dennick (Mary Hitchcock)",female,45.0,164.8667,S,high
+319,1,1,"Wick, Miss. Mary Natalie",female,31.0,164.8667,S,high
+269,1,1,"Graham, Mrs. William Thompson (Edith Junkins)",female,58.0,153.4625,S,high
+610,1,1,"Shutes, Miss. Elizabeth W",female,40.0,153.4625,S,high
+298,0,1,"Allison, Miss. Helen Loraine",female,2.0,151.55,S,high
+499,0,1,"Allison, Mrs. Hudson J C (Bessie Waldo Daniels)",female,25.0,151.55,S,high
+709,1,1,"Cleaver, Miss. Alice",female,22.0,151.55,S,high
+196,1,1,"Lurette, Miss. Elise",female,58.0,146.5208,C,high
+32,1,1,"Spencer, Mrs. William Augustus (Marie Eugenie)",female,30.0,146.5208,C,high
+270,1,1,"Bissette, Miss. Amelia",female,35.0,135.6333,S,high
+326,1,1,"Young, Miss. Marie Grice",female,36.0,135.6333,C,high
+338,1,1,"Burns, Miss. Elizabeth Margaret",female,41.0,134.5,C,high
+320,1,1,"Spedden, Mrs. Frederic Oakley (Margaretta Corning Stone)",female,40.0,134.5,C,high
+335,1,1,"Frauenthal, Mrs. Henry William (Clara Heinsheimer)",female,30.0,133.65,S,high
+436,1,1,"Carter, Miss. Lucile Polk",female,14.0,120.0,S,high
+764,1,1,"Carter, Mrs. William Ernest (Lucile Polk)",female,36.0,120.0,S,high
+216,1,1,"Newell, Miss. Madeleine",female,31.0,113.275,C,high
+394,1,1,"Newell, Miss. Marjorie",female,23.0,113.275,C,high
+582,1,1,"Thayer, Mrs. John Borland (Marian Longstreth Morris)",female,39.0,110.8833,C,high
+307,1,1,"Fleming, Miss. Margaret",female,30.0,110.8833,C,high
+308,1,1,"Penasco y Castellana, Mrs. Victor de Satode (Maria Josefa Perez de Soto y Vallejo)",female,17.0,108.9,C,high
+538,1,1,"LeRoy, Miss. Bertha",female,30.0,106.425,C,high
+521,1,1,"Perreault, Miss. Anne",female,30.0,93.5,S,high
+821,1,1,"Hays, Mrs. Charles Melville (Clara Jennings Gregg)",female,52.0,93.5,S,high
+292,1,1,"Bishop, Mrs. Dickinson H (Helen Walton)",female,19.0,91.0792,C,high
+487,1,1,"Hoyt, Mrs. Frederick Maxfield (Jane Anne Forby)",female,35.0,90.0,S,high
+413,1,1,"Minahan, Miss. Daisy E",female,33.0,90.0,Q,high
+850,1,1,"Goldenberg, Mrs. Samuel L (Edwiga Grabowska)",female,30.0,89.1042,C,high
+505,1,1,"Maioni, Miss. Roberta",female,16.0,86.5,S,high
+258,1,1,"Cherry, Miss. Gladys",female,30.0,86.5,S,high
+760,1,1,"Rothes, the Countess. of (Lucy Noel Martha Dyer-Edwards)",female,33.0,86.5,S,high
+231,1,1,"Harris, Mrs. Henry Birkhardt (Irene Wallach)",female,35.0,83.475,S,high
+836,1,1,"Compton, Miss. Sara Rebecca",female,39.0,83.1583,C,high
+880,1,1,"Potter, Mrs. Thomas Jr (Lily Alexenia Wilson)",female,56.0,83.1583,C,high
+311,1,1,"Hays, Miss. Margaret Bechstein",female,24.0,83.1583,C,high
+376,1,1,"Meyer, Mrs. Edgar Joseph (Leila Saks)",female,30.0,82.1708,C,high
+62,1,1,"Icard, Miss. Amelie",female,38.0,80.0,,high
+830,1,1,"Stone, Mrs. George Nelson (Martha Evelyn)",female,62.0,80.0,,high
+559,1,1,"Taussig, Mrs. Emil (Tillie Mandelbaum)",female,39.0,79.65,S,high
+586,1,1,"Taussig, Miss. Ruth",female,18.0,79.65,S,high
+257,1,1,"Thorne, Mrs. Gertrude Maybelle",female,30.0,79.2,C,high
+291,1,1,"Barber, Miss. Ellen ""Nellie""",female,26.0,78.85,S,high
+592,1,1,"Stephenson, Mrs. Walter Bertram (Martha Eustis)",female,52.0,78.2667,C,high
+497,1,1,"Eustis, Miss. Elizabeth Mussey",female,54.0,78.2667,C,high
+628,1,1,"Longley, Miss. Gretchen Fiske",female,21.0,77.9583,S,high
+766,1,1,"Hogeboom, Mrs. John C (Anna Andrews)",female,51.0,77.9583,S,high
+276,1,1,"Andrews, Miss. Kornelia Theodosia",female,63.0,77.9583,S,high
+53,1,1,"Harper, Mrs. Henry Sleeper (Myna Haxtun)",female,49.0,76.7292,C,high
+219,1,1,"Bazzani, Miss. Albina",female,32.0,76.2917,C,high
+367,1,1,"Warren, Mrs. Frank Manley (Anna Sophia Atkinson)",female,60.0,75.25,C,high
+2,1,1,"Cumings, Mrs. John Bradley (Florence Briggs Thayer)",female,38.0,71.2833,C,high
+541,1,1,"Crosby, Miss. Harriet R",female,36.0,71.0,S,high
+370,1,1,"Aubart, Mme. Leontine Pauline",female,24.0,69.3,C,high
+642,1,1,"Sagesser, Mlle. Emma",female,24.0,69.3,C,high
+152,1,1,"Pears, Mrs. Thomas (Edith Wearne)",female,22.0,66.6,S,high
+616,1,2,"Herman, Miss. Alice",female,24.0,65.0,S,high
+755,1,2,"Herman, Mrs. Samuel (Jane Laver)",female,48.0,65.0,S,high
+514,1,1,"Rothschild, Mrs. Martin (Elizabeth L. Barrett)",female,54.0,59.4,C,high
+330,1,1,"Hippach, Miss. Jean Gertrude",female,16.0,57.9792,C,high
+524,1,1,"Hippach, Mrs. Louis Albert (Ida Sophia Fischer)",female,44.0,57.9792,C,high
+782,1,1,"Dick, Mrs. Albert Adrian (Vera Gillespie)",female,17.0,57.0,S,high
+310,1,1,"Francatelli, Miss. Laura Mabel",female,30.0,56.9292,C,high
+578,1,1,"Silvey, Mrs. William Baird (Alice Munger)",female,39.0,55.9,S,high
+167,1,1,"Chibnall, Mrs. (Edith Martha Bowerman)",female,30.0,55.0,S,high
+357,1,1,"Bowerman, Miss. Elsie Edith",female,22.0,55.0,S,high
+4,1,1,"Futrelle, Mrs. Jacques Heath (Lily May Peel)",female,35.0,53.1,S,high
+810,1,1,"Chambers, Mrs. Norman Campbell (Bertha Griggs)",female,33.0,53.1,S,high
+872,1,1,"Beckwith, Mrs. Richard Leonard (Sallie Monypeny)",female,47.0,52.5542,S,high
+384,1,1,"Holverson, Mrs. Alexander Oskar (Mary Aline Towner)",female,35.0,52.0,S,high
+670,1,1,"Taylor, Mrs. Elmer Zebley (Juliet Cummins Wright)",female,30.0,52.0,S,high
+458,1,1,"Kenyon, Mrs. Frederick R (Marion)",female,30.0,51.8625,S,high
+572,1,1,"Appleton, Mrs. Edward Dale (Charlotte Lamson)",female,53.0,51.4792,S,high
+711,1,1,"Mayne, Mlle. Berthe Antonine (""Mrs de Villiers"")",female,24.0,49.5042,C,high
+540,1,1,"Frolicher, Miss. Hedwig Margaritha",female,22.0,49.5,C,high
+609,1,2,"Laroche, Mrs. Joseph (Juliette Marie Louise Lafargue)",female,22.0,41.5792,C,high
+44,1,2,"Laroche, Miss. Simonne Marie Anne Andree",female,3.0,41.5792,C,high
+557,1,1,"Duff Gordon, Lady. (Lucille Christiana Sutherland) (""Mrs Morgan"")",female,48.0,39.6,C,high
+854,1,1,"Lines, Miss. Mary Conover",female,16.0,39.4,S,high
+671,1,2,"Brown, Mrs. Thomas William Solomon (Elizabeth Catherine Ford)",female,40.0,39.0,S,high
+619,1,2,"Becker, Miss. Marion Louise",female,4.0,39.0,S,high
+721,1,2,"Harper, Miss. Annie Jessie ""Nina""",female,6.0,33.0,S,high
+597,1,2,"Leitch, Miss. Jessie Wills",female,30.0,33.0,S,high
+417,1,2,"Drew, Mrs. James Vivian (Lulu Thorne Christian)",female,34.0,32.5,S,high
+843,1,1,"Serepeca, Miss. Augusta",female,30.0,31.0,C,high
+10,1,2,"Nasser, Mrs. Nicholas (Adele Achem)",female,14.0,30.0708,C,high
+888,1,1,"Graham, Miss. Margaret Edith",female,19.0,30.0,S,high
+581,1,2,"Christy, Miss. Julie Rachel",female,25.0,30.0,S,high
+324,1,2,"Caldwell, Mrs. Albert Francis (Sylvia Mae Harbaugh)",female,22.0,29.0,S,high
+178,0,1,"Isham, Miss. Ann Elizabeth",female,50.0,28.7125,C,high
+473,1,2,"West, Mrs. Edwy Arthur (Ada Mary Worth)",female,33.0,27.75,S,high
+59,1,2,"West, Miss. Constance Mirium",female,5.0,27.75,S,high
+195,1,1,"Brown, Mrs. James Joseph (Margaret Tobin)",female,44.0,27.7208,C,high
+601,1,2,"Jacobsohn, Mrs. Sidney Samuel (Amy Frances Christy)",female,24.0,27.0,S,high
+12,1,1,"Bonnell, Miss. Elizabeth",female,58.0,26.55,S,high
+137,1,1,"Newsom, Miss. Helen Monypeny",female,19.0,26.2833,S,high
+238,1,2,"Collyer, Miss. Marjorie ""Lottie""",female,8.0,26.25,S,high
+536,1,2,"Hart, Miss. Eva Miriam",female,7.0,26.25,S,high
+441,1,2,"Hart, Mrs. Benjamin (Esther Ada Bloomfield)",female,45.0,26.25,S,high
+802,1,2,"Collyer, Mrs. Harvey (Charlotte Annie Tate)",female,31.0,26.25,S,high
+881,1,2,"Shelley, Mrs. William (Imanita Parrish Hall)",female,25.0,26.0,S,high
+428,1,2,"Phillips, Miss. Kate Florence (""Mrs Kate Louise Phillips Marshall"")",female,19.0,26.0,S,high
+317,1,2,"Kantor, Mrs. Sinai (Miriam Sternin)",female,24.0,26.0,S,high
+427,1,2,"Clarke, Mrs. Charles V (Ada Maria Winfield)",female,28.0,26.0,S,high
+313,0,2,"Lahtinen, Mrs. William (Anna Sylfven)",female,26.0,26.0,S,high
+433,1,2,"Louch, Mrs. Charles Alexander (Alice Adelaide Slow)",female,42.0,26.0,S,high
+519,1,2,"Angle, Mrs. William A (Florence ""Mary"" Agnes Hughes)",female,36.0,26.0,S,high
+507,1,2,"Quick, Mrs. Frederick Charles (Jane Richards)",female,33.0,26.0,S,high
+54,1,2,"Faunthorpe, Mrs. Lizzie (Elizabeth Anne Wilkinson)",female,29.0,26.0,S,high
+260,1,2,"Parrish, Mrs. (Lutie Davis)",female,50.0,26.0,S,high
+134,1,2,"Weisz, Mrs. Leopold (Mathilde Francoise Pede)",female,29.0,26.0,S,high
+855,0,2,"Carter, Mrs. Ernest Courtenay (Lilian Hughes)",female,44.0,26.0,S,high
+531,1,2,"Quick, Miss. Phyllis May",female,2.0,26.0,S,high
+547,1,2,"Beane, Mrs. Edward (Ethel Clarke)",female,19.0,26.0,S,high
+797,1,1,"Leader, Dr. Alice (Farnham)",female,49.0,25.9292,S,high
+863,1,1,"Swift, Mrs. Frederick Joel (Margaret Welles Barron)",female,48.0,25.9292,S,high
+875,1,2,"Abelson, Mrs. Samuel (Hannah Wizosky)",female,28.0,24.0,C,high
+775,1,2,"Hocking, Mrs. Elizabeth (Eliza Needs)",female,54.0,23.0,S,high
+652,1,2,"Doling, Miss. Elsie",female,18.0,23.0,S,high
+99,1,2,"Doling, Mrs. John T (Ada Julia Bone)",female,34.0,23.0,S,high
+751,1,2,"Wells, Miss. Joan",female,4.0,23.0,S,high
+42,0,2,"Turpin, Mrs. William John Robert (Dorothy Ann Wonnacott)",female,27.0,21.0,S,high
+212,1,2,"Cameron, Miss. Clear Annie",female,35.0,21.0,S,high
+727,1,2,"Renouf, Mrs. Peter Henry (Lillian Jefferys)",female,30.0,21.0,S,high
+273,1,2,"Mellinger, Mrs. (Elizabeth Anne Maidment)",female,41.0,19.5,S,high
+447,1,2,"Mellinger, Miss. Madeleine Violet",female,13.0,19.5,S,high
+438,1,2,"Richards, Mrs. Sidney (Emily Hocking)",female,24.0,18.75,S,high
+16,1,2,"Hewlett, Mrs. (Mary D Kingcome) ",female,55.0,16.0,S,high
+162,1,2,"Watt, Mrs. James (Elizabeth ""Bessie"" Inglis Milne)",female,40.0,15.75,S,high
+248,1,2,"Hamalainen, Mrs. William (Anna)",female,24.0,14.5,S,high
+867,1,2,"Duran y More, Miss. Asuncion",female,27.0,13.8583,C,high
+474,1,2,"Jerwan, Mrs. Amin S (Marie Marthe Thuillard)",female,23.0,13.7917,C,high
+707,1,2,"Kelly, Mrs. Florence ""Fannie""",female,45.0,13.5,S,high
+191,1,2,"Pinsky, Mrs. (Rosa)",female,32.0,13.0,S,high
+124,1,2,"Webber, Miss. Susan",female,32.5,13.0,S,high
+358,0,2,"Funk, Miss. Annie Clemmer",female,38.0,13.0,S,high
+346,1,2,"Brown, Miss. Amelia ""Mildred""",female,24.0,13.0,S,high
+577,1,2,"Garside, Miss. Ethel",female,34.0,13.0,S,high
+200,0,2,"Yrois, Miss. Henriette (""Mrs Harbeck"")",female,24.0,13.0,S,high
+418,1,2,"Silven, Miss. Lyyli Karoliina",female,18.0,13.0,S,high
+388,1,2,"Buss, Miss. Kate",female,36.0,13.0,S,high
+347,1,2,"Smith, Miss. Marion Elsie",female,40.0,13.0,S,high
+328,1,2,"Ball, Mrs. (Ada E Hall)",female,36.0,13.0,S,high
+866,1,2,"Bystrom, Mrs. (Karolina)",female,42.0,13.0,S,high
+748,1,2,"Sinkkonen, Miss. Anna",female,30.0,13.0,S,high
+444,1,2,"Reynaldo, Ms. Encarnacion",female,28.0,13.0,S,high
+636,1,2,"Davis, Miss. Mary",female,28.0,13.0,S,high
+400,1,2,"Trout, Mrs. William H (Jessie L)",female,28.0,12.65,S,high
+323,1,2,"Slayter, Miss. Hilda Mary",female,30.0,12.35,Q,high
+304,1,2,"Keane, Miss. Nora A",female,30.0,12.35,Q,high
+390,1,2,"Lehmann, Miss. Bertha",female,17.0,12.0,C,high
+57,1,2,"Rugg, Miss. Emily",female,21.0,10.5,S,high
+85,1,2,"Ilett, Miss. Bertha",female,17.0,10.5,S,high
+67,1,2,"Nye, Mrs. (Elizabeth Ramell)",female,29.0,10.5,S,high
+459,1,2,"Toomey, Miss. Ellen",female,50.0,10.5,S,high
+527,1,2,"Ridsdale, Miss. Lucy",female,50.0,10.5,S,high
+517,1,2,"Lemore, Mrs. (Amelia Milley)",female,34.0,10.5,S,high
+718,1,2,"Troutt, Miss. Edwina Celia ""Winnie""",female,27.0,10.5,S,high
+773,0,2,"Mack, Mrs. (Mary)",female,57.0,10.5,S,high
